@@ -1,7 +1,7 @@
 // Refreshes data/site.json from two public feeds, no API keys needed:
 //   1. YouTube's feed of long-form uploads  -> youtube.videos (latest 4)
 //   2. The newsletter's RSS feed            -> newsletter.posts (latest 3)
-// Run every 6 hours by .github/workflows/update.yml. Each feed is independent:
+// Run weekly by .github/workflows/update.yml. Each feed is independent:
 // if one fails, the other still updates and the old values are kept.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
