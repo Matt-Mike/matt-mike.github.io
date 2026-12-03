@@ -1,0 +1,542 @@
+{
+  "updated": "2026-12-03",
+  "email": "mattmike@thedriveagency.co",
+  "socials": [
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "unit": "followers",
+      "count": 97143,
+      "url": "https://www.linkedin.com/in/matthewmike/",
+      "cta": "Follow"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "unit": "subscribers",
+      "count": 31300,
+      "url": "https://www.youtube.com/@mattmike",
+      "cta": "Subscribe"
+    },
+    {
+      "id": "substack",
+      "name": "The Data Point",
+      "unit": "newsletter subscribers",
+      "count": 12561,
+      "url": "https://thdatapoint.substack.com/",
+      "cta": "Subscribe"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "unit": "followers",
+      "count": 143,
+      "url": "https://instagram.com/its_mattmike",
+      "cta": "Follow"
+    }
+  ],
+  "youtube": {
+    "channelId": "UC_tgXLfHYVXFIe-8c4cRUNQ",
+    "longformPlaylist": "UULF_tgXLfHYVXFIe-8c4cRUNQ",
+    "videos": [
+      {
+        "id": "T8Jz5oQp2SM",
+        "title": "Claude Has Just KILLED PowerPoint (Insane Update for Data Analysts)",
+        "published": "2026-12-01"
+      },
+      {
+        "id": "uoMtT_1-BIA",
+        "title": "Claude Has Changed Data Analytics FOREVER [Full Setup]",
+        "published": "2026-11-20"
+      },
+      {
+        "id": "QoTG9m0a3L4",
+        "title": "The NEW AI Tools Every Data Analyst Needs in 2027 (Don't Get Replaced!)",
+        "published": "2026-11-11"
+      },
+      {
+        "id": "92N-IrFEsnY",
+        "title": "The ONE Skill That is Worth More Than a Data Degree in 2027",
+        "published": "2026-11-02"
+      }
+    ]
+  },
+  "work": [
+    {
+      "type": "Certifications",
+      "kind": "image",
+      "img": "img/work/certification-tier-list.jpg",
+      "alt": "Tier list: Data Analyst Certifications ranked S to F",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533153799838879744/",
+      "impressions": 459505
+    },
+    {
+      "type": "Data modeling",
+      "kind": "image",
+      "img": "img/work/data-modeling-patterns.jpg",
+      "alt": "Infographic: Data Modeling Patterns",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490034271412383745/",
+      "impressions": 201985
+    },
+    {
+      "type": "SQL",
+      "kind": "image",
+      "img": "img/work/sql-window-functions.jpg",
+      "alt": "Infographic: SQL Window Functions",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490401305371471873/",
+      "impressions": 156521
+    },
+    {
+      "type": "Career roadmap",
+      "kind": "image",
+      "img": "img/work/data-analyst-roadmap.jpg",
+      "alt": "Infographic: Data Analyst Roadmap 2026",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527366538555969536/",
+      "impressions": 98562
+    }
+  ],
+  "learn": [
+    {
+      "tag": "LinkedIn Learning course",
+      "title": "Power BI + Claude: AI-Powered Modeling with the MCP Connector",
+      "blurb": "Connect Claude to your Power BI models and build measures, documentation and bulk changes in plain language.",
+      "meta": [
+        "43 min",
+        "Intermediate",
+        "4.7 rating (121)"
+      ],
+      "img": "img/shots/course.jpg",
+      "site": "linkedin.com/learning",
+      "url": "https://www.linkedin.com/learning/power-bi-claude-ai-powered-modeling-with-the-mcp-connector/",
+      "cta": "Take the course",
+      "cat": "LinkedIn Learning"
+    },
+    {
+      "tag": "Newsletter",
+      "title": "The Data Point",
+      "blurb": "Practical articles on data, AI and growing your career, sent to your inbox.",
+      "meta": [
+        "Free",
+        "Every other week"
+      ],
+      "img": "img/shots/newsletter.jpg",
+      "site": "thdatapoint.substack.com",
+      "url": "https://thdatapoint.substack.com/",
+      "cta": "Subscribe free",
+      "cat": "Newsletter"
+    },
+    {
+      "tag": "Course",
+      "title": "The Data Career Maker",
+      "blurb": "A step-by-step course on the data job hunt: resume, portfolio, networking and interviews.",
+      "meta": [
+        "90 minutes",
+        "12 bonus resources"
+      ],
+      "img": "img/shots/careermaker.jpg",
+      "site": "thedatacareermaker.carrd.co",
+      "url": "https://thedatacareermaker.carrd.co/",
+      "cta": "See the course",
+      "cat": "Job hunt course"
+    }
+  ],
+  "comingSoon": {
+    "tag": "Coming soon on LinkedIn Learning",
+    "title": "AI-Assisted Power BI Development with GitHub Copilot"
+  },
+  "brands": [
+    {
+      "name": "Anthropic",
+      "img": "img/logos/anthropic.png",
+      "h": 15
+    },
+    {
+      "name": "Gamma",
+      "img": "img/logos/gamma.png",
+      "h": 19
+    },
+    {
+      "name": "Granola",
+      "img": "img/logos/granola.png",
+      "h": 28
+    },
+    {
+      "name": "Miro",
+      "img": "img/logos/miro.png",
+      "h": 40
+    },
+    {
+      "name": "Replit",
+      "img": "img/logos/replit.png",
+      "h": 32
+    },
+    {
+      "name": "Wispr Flow",
+      "img": "img/logos/wisprflow.png",
+      "h": 31
+    },
+    {
+      "name": "DataCamp",
+      "img": "img/logos/datacamp.png",
+      "h": 30
+    },
+    {
+      "name": "Coursera",
+      "img": "img/logos/coursera.png",
+      "h": 19
+    }
+  ],
+  "partners": [
+    {
+      "name": "Anthropic",
+      "img": "img/logos/anthropic.png",
+      "h": 19
+    },
+    {
+      "name": "Gamma",
+      "img": "img/logos/gamma.png",
+      "h": 24
+    },
+    {
+      "name": "Granola",
+      "img": "img/logos/granola.png",
+      "h": 27
+    },
+    {
+      "name": "Miro",
+      "img": "img/logos/miro.png",
+      "h": 35
+    },
+    {
+      "name": "Replit",
+      "img": "img/logos/replit.png",
+      "h": 31
+    },
+    {
+      "name": "Wispr Flow",
+      "img": "img/logos/wisprflow.png",
+      "h": 30
+    },
+    {
+      "name": "DataCamp",
+      "img": "img/logos/datacamp.png",
+      "h": 26
+    },
+    {
+      "name": "Coursera",
+      "img": "img/logos/coursera.png",
+      "h": 23
+    },
+    {
+      "name": "Parallels",
+      "img": "img/logos/parallels.png",
+      "h": 28
+    },
+    {
+      "name": "TDWI",
+      "img": "img/logos/tdwi.png",
+      "h": 40
+    },
+    {
+      "name": "Templafy",
+      "img": "img/logos/templafy.png",
+      "h": 30
+    },
+    {
+      "name": "Jobright",
+      "img": "img/logos/jobright.png",
+      "h": 29
+    },
+    {
+      "name": "Great Learning",
+      "img": "img/logos/greatlearning.png",
+      "h": 33
+    },
+    {
+      "name": "Tango",
+      "img": "img/logos/tango.png",
+      "h": 38
+    },
+    {
+      "name": "Lindy",
+      "img": "img/logos/lindy.png",
+      "h": 30
+    },
+    {
+      "name": "Whatagraph",
+      "img": "img/logos/whatagraph.png",
+      "h": 27
+    },
+    {
+      "name": "Udemy",
+      "img": "img/logos/udemy.png",
+      "h": 35
+    },
+    {
+      "name": "Springboard",
+      "img": "img/logos/springboard.png",
+      "h": 24
+    },
+    {
+      "name": "Skyvia",
+      "img": "img/logos/skyvia.png",
+      "h": 28
+    }
+  ],
+  "reach": {
+    "asOf": "2026-12-03",
+    "linkedinImpressionsYear": 4263326,
+    "linkedinYear": 2026,
+    "youtubeViews": 2428458
+  },
+  "cases": [
+    {
+      "brand": "TDWI",
+      "format": "Sponsored YouTube video",
+      "title": "How Much SQL, Python, Power BI You ACTUALLY Need in 2026",
+      "img": "img/cases/2q7nQnfl_y0.jpg",
+      "url": "https://www.youtube.com/watch?v=2q7nQnfl_y0",
+      "count": 200637,
+      "metric": "views"
+    },
+    {
+      "brand": "DataCamp",
+      "format": "Sponsored YouTube video",
+      "title": "This is how you'll become a REMOTE Data Analyst in 2026",
+      "img": "img/cases/q5MOKiZzSFA.jpg",
+      "url": "https://www.youtube.com/watch?v=q5MOKiZzSFA",
+      "count": 195827,
+      "metric": "views"
+    },
+    {
+      "brand": "Walter Writes AI",
+      "format": "Sponsored YouTube video",
+      "title": "Claude Just Changed Power BI FOREVER",
+      "img": "img/cases/zMZ8DDkxPOc.jpg",
+      "url": "https://www.youtube.com/watch?v=zMZ8DDkxPOc",
+      "count": 138548,
+      "metric": "views"
+    }
+  ],
+  "linkedinCases": [
+    {
+      "brand": "DataCamp",
+      "format": "Sponsored LinkedIn post",
+      "title": "If you got plans this week, cancel them! DataCamp is FREE THIS WEEK!",
+      "img": "img/cases/li-datacamp.jpg",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467198727527555073/"
+    },
+    {
+      "brand": "Wispr Flow",
+      "format": "Sponsored LinkedIn infographic",
+      "title": "I stopped typing my code requests.",
+      "img": "img/cases/li-wisprflow.jpg",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521957441610276864/"
+    },
+    {
+      "brand": "Miro",
+      "format": "Sponsored LinkedIn carousel",
+      "title": "Collaboration is the biggest AI hurdle in 2026.",
+      "img": "img/cases/li-miro.jpg",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7462858294374596608/"
+    }
+  ],
+  "repeat": {
+    "brand": "DataCamp",
+    "logo": "img/logos/datacamp.png",
+    "count": 14,
+    "unit": "sponsored YouTube videos",
+    "since": "August 2025",
+    "also": "Many other brands have sponsored more than one video or post, including Wispr Flow, Miro, Replit and Parallels."
+  },
+  "audience": {
+    "asOf": "2026-12-03",
+    "linkedin": {
+      "seniority": [
+        [
+          "Senior",
+          36
+        ],
+        [
+          "Entry level",
+          31
+        ],
+        [
+          "Managers, directors and executives",
+          11
+        ]
+      ],
+      "bigCompany": 38,
+      "titles": [
+        "Data Analyst",
+        "Data Engineer",
+        "Software Engineer",
+        "Business Analyst",
+        "Data Scientist"
+      ],
+      "industries": [
+        "IT services and consulting",
+        "Data infrastructure and analytics",
+        "Technology and internet",
+        "Software development",
+        "Financial services"
+      ]
+    },
+    "youtube": {
+      "period": "2026",
+      "age": [
+        [
+          "18 to 24",
+          20
+        ],
+        [
+          "25 to 34",
+          42
+        ],
+        [
+          "35 to 44",
+          22
+        ],
+        [
+          "45 and over",
+          15
+        ]
+      ],
+      "men": 78,
+      "women": 22,
+      "countries": [
+        "United States",
+        "India",
+        "United Kingdom",
+        "Canada"
+      ],
+      "core": 64,
+      "views": 1382427,
+      "hours": 55631
+    }
+  },
+  "resources": {
+    "disclosure": "As an affiliate with the brands on this page, I earn a commission from qualifying purchases made through these links.",
+    "datacamp": {
+      "logo": "img/logos/datacamp.png",
+      "blurb": "Hands-on courses, career tracks and certifications for data skills.",
+      "groups": [
+        {
+          "title": "Certifications",
+          "links": [
+            [
+              "Data Analyst Certification",
+              "https://datacamp.pxf.io/YRkWZq"
+            ],
+            [
+              "Power BI Data Analyst Certification",
+              "https://datacamp.pxf.io/K0YkQz"
+            ],
+            [
+              "Data Scientist Certification",
+              "https://datacamp.pxf.io/7aB3YO"
+            ],
+            [
+              "SQL Associate Certification",
+              "https://datacamp.pxf.io/LKYe9O"
+            ]
+          ]
+        },
+        {
+          "title": "Data analyst tracks",
+          "links": [
+            [
+              "Data Analyst with Python",
+              "https://datacamp.pxf.io/DyMD4q"
+            ],
+            [
+              "Data Analyst with Power BI",
+              "https://datacamp.pxf.io/QjxVkz"
+            ],
+            [
+              "Associate Data Analyst in SQL",
+              "https://datacamp.pxf.io/ra1j5B"
+            ]
+          ]
+        },
+        {
+          "title": "Business intelligence",
+          "links": [
+            [
+              "Power BI Fundamentals",
+              "https://datacamp.pxf.io/e1xdmZ"
+            ],
+            [
+              "Tableau Fundamentals",
+              "https://datacamp.pxf.io/LKYe93"
+            ]
+          ]
+        },
+        {
+          "title": "Programming languages",
+          "links": [
+            [
+              "Python Fundamentals for Data Science",
+              "https://datacamp.pxf.io/xLqA13"
+            ],
+            [
+              "Python Fundamentals for Programming",
+              "https://datacamp.pxf.io/QjxVk9"
+            ],
+            [
+              "SQL Fundamentals",
+              "https://datacamp.pxf.io/9LBvKY"
+            ],
+            [
+              "R Programming Fundamentals",
+              "https://datacamp.pxf.io/ra1j5d"
+            ]
+          ]
+        },
+        {
+          "title": "Data science and engineering",
+          "links": [
+            [
+              "Associate Data Scientist in Python",
+              "https://datacamp.pxf.io/POq15q"
+            ],
+            [
+              "Associate Data Scientist in R",
+              "https://datacamp.pxf.io/55BO4D"
+            ],
+            [
+              "Data Engineer in Python",
+              "https://datacamp.pxf.io/kOPLxv"
+            ]
+          ]
+        },
+        {
+          "title": "AI",
+          "links": [
+            [
+              "AI Engineer for Developers",
+              "https://datacamp.pxf.io/jejKqb"
+            ],
+            [
+              "AI Engineer for Data Scientists",
+              "https://datacamp.pxf.io/55BO4o"
+            ],
+            [
+              "Developing AI Applications",
+              "https://datacamp.pxf.io/kOPLxx"
+            ]
+          ]
+        }
+      ]
+    },
+    "jobright": {
+      "logo": "img/logos/jobright.png",
+      "name": "Jobright.ai",
+      "blurb": "An AI job search platform. It matches you to roles, tailors your resume to each one, autofills applications and helps you find a referral contact. It's free to use.",
+      "url": "https://jobright.ai/?utm_source=1018&utm_campaign=mattmike",
+      "cta": "Try Jobright.ai free",
+      "video": "https://www.youtube.com/watch?v=RCECd6SpFlA",
+      "videoCta": "Watch me test it"
+    }
+  }
+}
