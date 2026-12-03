@@ -18,303 +18,99 @@
 <link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE work: a brand-facing page a marketing manager can scan in a minute
-   IDEA the results page of a press kit, in the same cream, ink and gold as the home page
-   PICTURE the reach numbers up top, then real thumbnails of sponsored videos with their view counts
-   COLOUR cream ground, ink text, gold lead; white cards with fine ink edges
-   TYPE Sora for headings and text, Roboto Mono for small labels only
-   LAYOUT laptop: pitch left, reach panel right, logo wall under; phone: pitch, reach, logos */
-:root{color-scheme:light;--bg:#FEF8ED;--ink:#2D2D2D;--gold:#FBD188;--green:#4BD488;--peri:#91B4FF;--coral:#F26954;--panel:#FBF5E9;--line:rgba(45,45,45,.16);--soft:rgba(45,45,45,.72)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 Sora,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
-p{margin:0}
-.wrap{max-width:1160px;margin:0 auto;padding-inline:max(18px,4vw)}
-section{padding-block:clamp(44px,6.5vw,84px)}
-.label{font:500 13px/1.3 "Roboto Mono",ui-monospace,monospace;color:var(--soft)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border:2px solid var(--ink);border-radius:12px;background:#fff;font:600 15.5px Sora,sans-serif;color:var(--ink);text-decoration:none;cursor:pointer;transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
-.btn:active{transform:none;box-shadow:none}
-.btn.pri{background:var(--ink);color:var(--bg)}
-.btn.pri:hover{box-shadow:4px 4px 0 var(--gold)}
-.btn.gold{background:var(--gold)}
-:focus-visible{outline:3px solid var(--peri);outline-offset:3px}
-.card{background:#fff;border:1.5px solid var(--ink);border-radius:16px}
-.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 28px;margin-bottom:30px}
-.head h2{font-size:clamp(28px,3.8vw,42px)}
-.head p{max-width:46ch;color:var(--soft)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.className='js';setTimeout(function(){if(!window.__mm)document.documentElement.className=''},2500)</script>
+<script src="js/site.js" defer></script>
 </head>
-<body>
-
-<style>
-.nav{position:sticky;top:0;z-index:20;background:rgba(254,248,237,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
-.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:-.02em}
-.logo img{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--ink);object-fit:cover}
-.links{display:flex;gap:2px;align-items:center}
-.links a:not(.btn){padding:8px 13px;border-radius:9px;text-decoration:none;font-weight:600;font-size:15px}
-.links a:not(.btn):hover{background:rgba(45,45,45,.07)}
-.links a[aria-current]{background:var(--gold)}
-.links .btn{min-height:42px;padding:8px 16px;margin-left:8px;font-size:14.5px}
-.logo,.links a{white-space:nowrap}
-@media(max-width:900px){.links a:not(.btn):not(.home){display:none}}
-</style>
-<nav class="nav"><div class="wrap">
-  <a class="logo" href="index.html"><img src="img/avatar.jpg" alt="">Matt Mike</a>
-  <div class="links"><a class="home" href="index.html">Home</a><a href="#work">Past work</a><a href="#audience">Audience</a><a href="#formats">Formats</a><a href="partnerships.html" aria-current="page">For brands</a><a class="btn pri" href="#contact">Get rates</a></div>
-</div></nav>
-
-<style>
-.hero{padding-block:clamp(30px,5vw,60px) clamp(36px,4.5vw,56px)}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
-.tagline{display:inline-flex;align-items:center;gap:9px;border:1.5px solid var(--ink);border-radius:999px;padding:5px 14px 5px 11px;background:#fff;font:500 13.5px "Roboto Mono",monospace}
-.tagline i{width:9px;height:9px;border-radius:50%;background:var(--gold);border:1.5px solid var(--ink)}
-.hero h1{font-size:clamp(34px,5vw,60px);letter-spacing:-.035em;margin:22px 0 20px}
-.hero h1 mark{background:linear-gradient(transparent 58%,var(--gold) 58%,var(--gold) 92%,transparent 92%);color:inherit}
-.lede{font-size:clamp(17px,1.6vw,19px);max-width:52ch;color:var(--soft)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.reach{background:var(--ink);color:var(--bg);border-radius:20px;box-shadow:8px 8px 0 var(--gold);overflow:hidden}
-.reach .top{padding:22px 26px 20px;border-bottom:1px solid rgba(254,248,237,.18)}
-.reach .label{color:rgba(254,248,237,.72)}
-.reach .top b{display:block;font-size:clamp(40px,5vw,58px);font-weight:800;letter-spacing:-.035em;line-height:1.05;color:var(--gold);font-variant-numeric:tabular-nums}
-.reach dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.reach dl div{padding:18px 20px 20px;border-left:1px solid rgba(254,248,237,.18)}
-.reach dl div:first-child{border-left:0}
-.reach dt{font:500 12.5px/1.35 "Roboto Mono",monospace;color:rgba(254,248,237,.72)}
-.reach dd{margin:0 0 4px;font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.03em;white-space:nowrap}
-.reach dl{display:grid}
-.reach dl div{display:flex;flex-direction:column}
-@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:460px){.reach dl{grid-template-columns:minmax(0,1fr)}.reach dl div{border-left:0;border-top:1px solid rgba(254,248,237,.18);padding:14px 26px}.reach dl div:first-child{border-top:0}}
-</style>
-<header class="hero"><div class="wrap hgrid">
-  <div>
-    <span class="tagline"><i></i>Brand partnerships</span>
-    <h1>Put your product in front of people who <mark>work in data.</mark></h1>
-    <p class="lede">I make sponsored videos, LinkedIn posts and newsletter features for data, AI and B2B tech companies. I show the product inside real analyst work, so it reads as something worth trying.</p>
-    <div class="cta"><a class="btn pri" href="#contact">Contact me for rates</a><a class="btn" href="#work">See past work</a></div>
+<body data-page="brands">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html"><img src="img/avatar.jpg" alt="" width="38" height="38">Matt Mike</a>
+  <nav class="nav-links" aria-label="Sections"><a href="index.html">Home</a><a href="#work">Past work</a><a href="#audience">Audience</a><a href="#formats">Formats</a></nav>
+  <div class="nav-cta"><a class="btn btn-ink btn-sm" href="#contact">Get rates</a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
+</div></header>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="menu-top"><a class="logo" href="index.html"><img src="img/avatar.jpg" alt="" width="38" height="38">Matt Mike</a><button class="menu-btn" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <nav aria-label="Menu"><a href="index.html">Home</a><a href="#work">Past work</a><a href="#audience">Audience</a><a href="#formats">Formats</a><a href="resources.html">Resources</a></nav>
+  <a class="btn btn-ink" href="#contact">Get rates</a>
+</div>
+<main id="main">
+<section class="hero sm" id="top"><div class="wrap hero-grid">
+  <div class="seq" data-quiet>
+    <p class="kicker" style="--i:0">Brand partnerships</p>
+    <h1 style="--i:1">Put your product in front of people who <mark>work in data.</mark></h1>
+    <p class="lede" style="--i:2">I make sponsored videos, LinkedIn posts and newsletter features for data, AI and B2B tech companies. I show the product inside real analyst work, so it reads as something worth trying.</p>
+    <div class="cta-row" style="--i:3"><a class="btn btn-ink" href="#contact">Get rates</a><a class="btn" href="#work">See past work</a></div>
   </div>
-  <div class="reach" aria-label="Audience numbers">
-    <div class="top"><span class="label">Community across platforms</span><b id="total">141,147</b><span class="label" id="stamp">Follower counts updated Dec 3, 2026</span></div>
+  <div class="reach rv">
+    <div class="top"><span class="mono">Community across platforms</span><b id="total" data-n="0">0</b></div>
     <dl>
       <div><dd id="liImp">4.2M</dd><dt id="liImpL">LinkedIn impressions in 2026</dt></div>
-      <div><dd id="ytViews">2.4M</dd><dt>YouTube views, all time</dt></div>
+      <div><dd id="ytViews">2.4M</dd><dt>YouTube views all time</dt></div>
       <div><dd id="news">12.5K</dd><dt>newsletter subscribers</dt></div>
     </dl>
   </div>
-</div></header>
-
-<style>
-.wall{background:var(--panel);border-block:1px solid var(--line)}
-.wall .head{margin-bottom:26px}
-.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.tile{display:grid;place-items:center;min-height:92px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px}
-.tile img{width:auto;height:calc(var(--h)*1px);max-width:100%;object-fit:contain}
-.tile.more{background:transparent;border-style:dashed;border-color:var(--ink);font-weight:700;font-size:15px;text-align:center}
-@media(max-width:900px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:520px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{min-height:78px}.tile img{height:calc(var(--h)*.85px)}}
-</style>
-<section class="wall" id="brands"><div class="wrap">
-  <div class="head"><h2>Brands I've worked with</h2><p>Software, AI and education companies that reach data professionals.</p></div>
-  <div class="tiles" id="tiles"></div>
-  <div class="card repeat" id="repeat" hidden></div>
 </div></section>
 
-<style>
-.repeat{margin-top:24px;display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:14px clamp(22px,4vw,48px);align-items:center;padding:22px clamp(20px,3vw,32px);box-shadow:6px 6px 0 var(--gold)}
-.repeat .who{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
-.repeat .who img{height:30px;width:auto}
-.repeat .rn{display:flex;align-items:baseline;gap:12px}
-.repeat .rn b{font-size:clamp(44px,5.4vw,60px);font-weight:800;letter-spacing:-.04em;line-height:1}
-.repeat .rn .label{max-width:12em}
-.repeat p{color:var(--soft);font-size:15.5px;max-width:50ch}
-@media(max-width:860px){.repeat{grid-template-columns:minmax(0,1fr)}}
-.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.cs{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;transition:transform .14s,box-shadow .14s}
-.cs:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
-.cs .th{position:relative;border-bottom:1.5px solid var(--ink)}
-.cs .th img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.cs .in{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
-.cs h3{font-size:22px;letter-spacing:-.02em}
-.cs p{color:var(--soft);font-size:15px;line-height:1.45}
-.cs .th.li img{aspect-ratio:1/1}
-.cs .go{margin-top:auto;padding-top:14px;font:700 12.5px "Roboto Mono",monospace;display:inline-flex;align-items:center;gap:6px}
-.cs .go::after{content:"\2192"}
-.subhead{margin:56px 0 22px;display:flex;align-items:baseline;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
-.subhead h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em}
-.subhead p{color:var(--soft);font-size:16px}
-.cs .num{margin-top:auto;padding-top:14px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.cs .num .tag{margin-left:auto;font:700 11.5px "Roboto Mono",monospace;background:var(--gold);border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;white-space:nowrap;align-self:center}
-.cs .num b{font-size:clamp(28px,3vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1}
-.fine{margin-top:18px;font:500 12.5px "Roboto Mono",monospace;color:var(--soft)}
-@media(max-width:940px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.cgrid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="work"><div class="wrap">
-  <div class="head"><h2>Partnerships that performed</h2></div>
-  <div class="cgrid" id="cases"></div>
-  <p class="fine" id="asof"></p>
-  <div class="subhead"><h3>Sponsored on LinkedIn</h3><p>Photo posts, custom infographics and carousels.</p></div>
-  <div class="cgrid" id="liCases"></div>
+<section class="sec tint" id="brands"><div class="wrap">
+  <div class="sec-head"><h2>Brands I've worked with</h2></div>
+  <div class="tiles rv" id="tiles"></div>
+  <div class="repeat sig rv" id="repeat" hidden></div>
 </div></section>
 
-<style>
-.acols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.ac{padding:24px clamp(20px,2.6vw,28px) 26px;display:flex;flex-direction:column;gap:22px}
-.ac .ah{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.ac .ah h3{font-size:22px;display:flex;align-items:center;gap:10px}
-.ac .ah .ic{width:20px;height:20px}
-.ac .grp{display:grid;gap:10px}
-.bars{display:grid;gap:9px}
-.bar{display:grid;grid-template-columns:minmax(0,12.5em) minmax(0,1fr) 2.6em;gap:12px;align-items:center;font-size:15px;line-height:1.3}
-.bar i{display:block;height:13px;border:1.5px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden}
-.bar i::after{content:"";display:block;height:100%;width:var(--p);background:var(--gold);border-right:1.5px solid var(--ink);border-radius:999px}
-.bar b{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
-.fact{font-size:16px;line-height:1.45}
-.fact b{font-weight:800;font-size:1.25em;letter-spacing:-.02em}
-.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{border:1.5px solid var(--ink);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;background:var(--bg)}
-@media(max-width:900px){.acols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.bar{grid-template-columns:minmax(0,1fr) 2.6em;gap:5px 12px}.bar span{grid-column:1/-1}}
-</style>
-<section id="audience"><div class="wrap">
-  <div class="head"><h2>Who you'll reach</h2><p>Working data professionals and people building a career in data.</p></div>
-  <div class="acols" id="acols"></div>
-  <p class="fine" id="audAsOf"></p>
+<section class="sec" id="work"><div class="wrap">
+  <div class="sec-head"><h2>Partnerships that performed</h2></div>
+  <div class="row c3 swipe rv" id="cases"></div>
+  <p class="mono fine" id="asof"></p>
+  <h3 class="sub-head">Sponsored on LinkedIn</h3>
+  <div class="row c3 swipe rv" id="liCases"></div>
 </div></section>
 
-<style>
-.how{background:var(--panel);border-block:1px solid var(--line)}
-.hcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.hc{padding:22px 24px 24px}
-.hc h3{font-size:20px;margin-bottom:14px}
-.hc ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
-.hc li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:15.5px;line-height:1.45}
-.hc li::before{content:"";width:10px;height:10px;margin-top:7px;border-radius:50%;background:var(--gold);border:1.5px solid var(--ink)}
-.hc li b{font-weight:700}
-@media(max-width:900px){.hcols{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="how" id="formats"><div class="wrap">
-  <div class="head"><h2>How we can work together</h2><p>Pick one format or combine them across platforms.</p></div>
-  <div class="hcols">
-    <div class="card hc"><h3>Formats</h3><ul>
-      <li><span><b>Dedicated YouTube video</b> built around your product</span></li>
-      <li><span><b>YouTube integration</b>, a 60 to 90 second segment inside a video</span></li>
-      <li><span><b>YouTube Short</b></span></li>
-      <li><span><b>LinkedIn post</b></span></li>
-      <li><span><b>Newsletter feature</b> in The Data Point</span></li>
+<section class="sec tint" id="audience"><div class="wrap">
+  <div class="sec-head"><h2>Who you'll reach</h2></div>
+  <div class="aud" id="acols"></div>
+  <p class="mono fine" id="audAsOf"></p>
+</div></section>
+
+<section class="sec" id="formats"><div class="wrap">
+  <div class="sec-head"><h2>How we can work together</h2></div>
+  <div class="how rv">
+    <div><h3>Formats</h3><ul>
+      <li><b>Dedicated YouTube video</b> built around your product</li>
+      <li><b>YouTube integration</b>, a 60 to 90 second segment inside a video</li>
+      <li><b>YouTube Short</b></li>
+      <li><b>LinkedIn post</b></li>
+      <li><b>Newsletter feature</b> in The Data Point</li>
     </ul></div>
-    <div class="card hc"><h3>What every partnership includes</h3><ul>
-      <li><span>A draft for your review before anything is published</span></li>
-      <li><span>Performance numbers after the first 7 days</span></li>
-      <li><span>A lasting link on the post or video</span></li>
+    <div><h3>What every partnership includes</h3><ul>
+      <li>A draft for your review before anything is published</li>
+      <li>Performance numbers after the first 7 days</li>
+      <li>A lasting link on the post or video</li>
     </ul></div>
   </div>
 </div></section>
 
-<style>
-.partner{background:var(--ink);color:var(--bg)}
-.pgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
-.partner h2{font-size:clamp(30px,4.2vw,48px)}
-.partner h2 em{font-style:normal;color:var(--gold)}
-.partner p.big{margin-top:18px;max-width:54ch;color:rgba(254,248,237,.8);font-size:17px}
-.mailcard{background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,32px);box-shadow:8px 8px 0 var(--gold);display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.mailcard .addr{font-size:clamp(17px,2vw,22px);font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere;text-underline-offset:5px}
-.mailcard .row{display:flex;flex-wrap:wrap;gap:10px}
-.mailcard small{font:500 12.5px "Roboto Mono",monospace;color:var(--soft);min-height:1.3em}
-@media(max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="partner" id="contact"><div class="wrap pgrid">
-  <div>
+<section class="sec dark" id="contact" data-quiet><div class="wrap contact">
+  <div class="rv">
     <h2>Contact me for <em>rates and availability.</em></h2>
-    <p class="big">Tell us about the product, the timing and the formats you have in mind. I'm represented by The Drive Agency, and my team will reply with options.</p>
+    <p>Tell us about the product, the timing and the formats you have in mind. I'm represented by The Drive Agency, and my team will reply with options.</p>
   </div>
-  <div class="mailcard">
-    <span class="label">Partnership inquiries</span>
+  <div class="mail">
+    <span class="mono">Partnership inquiries</span>
     <a class="addr" id="mail" href="mailto:mattmike@thedriveagency.co">mattmike@thedriveagency.co</a>
-    <div class="row"><a class="btn pri" id="mailBtn" href="mailto:mattmike@thedriveagency.co">Send an email</a><button class="btn" id="copy">Copy address</button></div>
+    
+    <div class="btns"><a class="btn btn-ink" id="mailBtn" href="mailto:mattmike@thedriveagency.co">Send an email</a><button class="btn" id="copy" type="button">Copy address</button></div>
     <small id="copied" role="status"></small>
   </div>
 </div></section>
-
-<style>
-footer{padding-block:30px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
-.fl{display:flex;flex-wrap:wrap;gap:8px 10px}
-.fl a{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;background:#fff}
-.fl a:hover{border-color:var(--ink)}
-.ic{display:inline-block;flex:none;width:16px;height:16px;background:var(--ink);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
-footer small{font-size:13px;color:var(--soft)}
-.fnav{display:flex;gap:18px;font-size:14px;font-weight:600}
-.fnav a{text-underline-offset:4px}
-</style>
-<footer><div class="wrap">
-  <a class="logo" href="index.html"><img src="img/avatar.jpg" alt="">Matt Mike</a>
-  <div class="fl" id="footLinks"></div>
-  <div class="fnav"><a href="index.html">Home</a><a href="resources.html">Resources</a></div>
-  <small>&copy; <span id="yr">2026</span> Matt Mike LLC</small>
+</main>
+<footer class="foot" data-quiet><div class="wrap">
+  <div><a class="logo" href="index.html"><img src="img/avatar.jpg" alt="" width="38" height="38">Matt Mike</a><small>&copy; <span id="yr">2026</span> Matt Mike LLC</small></div>
+  <div><h3>Site</h3><ul><li><a href="index.html">Home</a></li><li><a href="#work">Past work</a></li><li><a href="#audience">Audience</a></li><li><a href="#formats">Formats</a></li></ul></div>
+  <div><h3>More</h3><ul><li><a href="resources.html">Resources</a></li><li><a href="partnerships.html">For brands</a></li><li><a href="https://thdatapoint.substack.com/subscribe" target="_blank" rel="noopener">Newsletter</a></li></ul></div>
+  <div><h3>Follow</h3><ul id="footSocial"></ul></div>
 </div></footer>
-
-<script>
-{
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmt=n=>Number(n).toLocaleString('en-US');
-const k=n=>n>=1e6?(Math.floor(n/1e5)/10)+'M':n>=1e5?Math.floor(n/1000)+'K':n>=1000?(Math.floor(n/100)/10)+'K':String(n);
-const day=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
-const month=s=>{const [y,m]=s.split('-').map(Number);return new Date(y,m-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'})};
-const ext='target="_blank" rel="noopener"';
-
-function render(d){
-  const total=d.socials.reduce((a,s)=>a+s.count,0);
-  $('total').textContent=fmt(total);
-  $('stamp').textContent='Follower counts updated '+day(d.updated);
-  $('liImp').textContent=k(d.reach.linkedinImpressionsYear);
-  $('liImpL').textContent='LinkedIn impressions in '+d.reach.linkedinYear;
-  $('ytViews').textContent=k(d.reach.youtubeViews);
-  const sub=d.socials.find(s=>s.id==='substack');
-  if(sub)$('news').textContent=k(sub.count);
-
-  $('tiles').innerHTML=d.partners.map(b=>`<div class="tile"><img src="${esc(b.img)}" alt="${esc(b.name)}" title="${esc(b.name)}" style="--h:${+b.h}" loading="lazy"></div>`).join('')+'<div class="tile more">and many more</div>';
-
-  $('cases').innerHTML=d.cases.map(c=>`<a class="card cs" href="${esc(c.url)}" ${ext}><div class="th"><img src="${esc(c.img)}" alt="" loading="lazy"></div><div class="in"><span class="label">${esc(c.format)}</span><h3>${esc(c.brand)}</h3><p>${esc(c.title)}</p><div class="num"><b>${k(c.count)}</b><span class="label">${esc(c.metric)}</span>${c.note?`<span class="tag">${esc(c.note)}</span>`:''}</div></div></a>`).join('');
-  $('liCases').innerHTML=(d.linkedinCases||[]).map(c=>`<a class="card cs" href="${esc(c.url)}" ${ext}><div class="th li"><img src="${esc(c.img)}" alt="" loading="lazy"></div><div class="in"><span class="label">${esc(c.format)}</span><h3>${esc(c.brand)}</h3><p>${esc(c.title)}</p><span class="go">View post</span></div></a>`).join('');
-  if(d.repeat){const r=d.repeat;$('repeat').hidden=false;$('repeat').innerHTML=`<div class="who"><span class="label">Long-term partner</span><img src="${esc(r.logo)}" alt="${esc(r.brand)}"></div><div class="rn"><b>${+r.count}</b><span class="label">${esc(r.unit)} since ${esc(r.since.split(' ').pop())}</span></div><p>${esc(r.brand)} has sponsored ${+r.count} of my YouTube videos since ${esc(r.since)}. ${esc(r.also)}</p>`}
-  if(d.audience){const a=d.audience,li=a.linkedin,yt=a.youtube;
-    const bars=rows=>{const mx=Math.max(...rows.map(r=>r[1]));return `<div class="bars">${rows.map(r=>`<div class="bar"><span>${esc(r[0])}</span><i style="--p:${Math.round(r[1]/mx*100)}%"></i><b>${+r[1]}%</b></div>`).join('')}</div>`};
-    const chips=xs=>`<ul class="chips">${xs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
-    const cnt=id=>{const s=d.socials.find(s=>s.id===id);return s?k(s.count)+' '+s.unit:''};
-    $('acols').innerHTML=`<div class="card ac"><div class="ah"><h3><span class="ic" style="--m:url(img/icons/linkedin.svg)"></span>LinkedIn</h3><span class="label">${esc(cnt('linkedin'))}</span></div>
-      <div class="grp"><span class="label">Seniority</span>${bars(li.seniority)}</div>
-      <p class="fact"><b>${+li.bigCompany}%</b> work at companies with more than 1,000 employees.</p>
-      <div class="grp"><span class="label">Top job titles</span>${chips(li.titles)}</div>
-      <div class="grp"><span class="label">Top industries</span>${chips(li.industries)}</div></div>
-    <div class="card ac"><div class="ah"><h3><span class="ic" style="--m:url(img/icons/youtube.svg)"></span>YouTube</h3><span class="label">${esc(cnt('youtube'))}</span></div>
-      <div class="grp"><span class="label">Viewer age</span>${bars(yt.age)}</div>
-      <p class="fact"><b>${+yt.core}%</b> of viewers are 25 to 44.</p>
-      <p class="fact"><b>${+yt.men}%</b> men, <b>${+yt.women}%</b> women.</p>
-      <div class="grp"><span class="label">Top countries</span>${chips(yt.countries)}</div>
-      <p class="fact"><b>${k(yt.views)}</b> views and <b>${k(yt.hours)}</b> hours watched in ${esc(yt.period)}.</p></div>`;
-    $('audAsOf').textContent='LinkedIn follower data and '+yt.period+' YouTube viewer data, as of '+month(a.asOf)+'.'}
-  $('asof').textContent='Views as of '+month(d.reach.asOf)+'.';
-
-  $('mail').textContent=d.email;$('mail').href=$('mailBtn').href='mailto:'+d.email;
-  $('footLinks').innerHTML=d.socials.map(s=>`<a href="${esc(s.url)}" ${ext}><span class="ic" style="--m:url(img/icons/${esc(s.id)}.svg)"></span>${esc(s.name)}</a>`).join('');
-  $('copy').onclick=()=>{
-    const done=()=>{$('copied').textContent='Copied to clipboard.'},fail=()=>{const r=document.createRange();r.selectNodeContents($('mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('copied').textContent='Selected. Copy it from above.'};
-    try{navigator.clipboard.writeText(d.email).then(done,fail)}catch(e){fail()}
-  };
-}
-$('yr').textContent=new Date().getFullYear();
-fetch('data/site.json',{cache:'no-cache'}).then(r=>r.json()).then(render).catch(e=>{console.error(e)});
-}
-</script>
+<div class="sticky" id="sticky"><b>Rates and availability</b><a class="btn" href="#contact">Get rates</a><button class="x" type="button" aria-label="Dismiss">&times;</button></div>
 </body>
 </html>

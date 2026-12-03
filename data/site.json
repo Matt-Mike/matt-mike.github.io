@@ -65,7 +65,7 @@
     {
       "type": "Certifications",
       "kind": "image",
-      "img": "img/work/certification-tier-list.jpg",
+      "img": "img/work/certification-tier-list.webp",
       "alt": "Tier list: Data Analyst Certifications ranked S to F",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533153799838879744/",
       "impressions": 459505
@@ -73,7 +73,7 @@
     {
       "type": "Data modeling",
       "kind": "image",
-      "img": "img/work/data-modeling-patterns.jpg",
+      "img": "img/work/data-modeling-patterns.webp",
       "alt": "Infographic: Data Modeling Patterns",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490034271412383745/",
       "impressions": 201985
@@ -81,7 +81,7 @@
     {
       "type": "SQL",
       "kind": "image",
-      "img": "img/work/sql-window-functions.jpg",
+      "img": "img/work/sql-window-functions.webp",
       "alt": "Infographic: SQL Window Functions",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490401305371471873/",
       "impressions": 156521
@@ -89,7 +89,7 @@
     {
       "type": "Career roadmap",
       "kind": "image",
-      "img": "img/work/data-analyst-roadmap.jpg",
+      "img": "img/work/data-analyst-roadmap.webp",
       "alt": "Infographic: Data Analyst Roadmap 2026",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527366538555969536/",
       "impressions": 98562
@@ -105,7 +105,7 @@
         "Intermediate",
         "4.7 rating (121)"
       ],
-      "img": "img/shots/course.jpg",
+      "img": "img/shots/course.webp",
       "site": "linkedin.com/learning",
       "url": "https://www.linkedin.com/learning/power-bi-claude-ai-powered-modeling-with-the-mcp-connector/",
       "cta": "Take the course",
@@ -116,13 +116,12 @@
       "title": "The Data Point",
       "blurb": "Practical articles on data, AI and growing your career, sent to your inbox.",
       "meta": [
-        "Free",
-        "Every other week"
+        "Free"
       ],
-      "img": "img/shots/newsletter.jpg",
+      "img": "img/shots/newsletter.webp",
       "site": "thdatapoint.substack.com",
       "url": "https://thdatapoint.substack.com/",
-      "cta": "Subscribe free",
+      "cta": "Read the latest issue",
       "cat": "Newsletter"
     },
     {
@@ -133,11 +132,12 @@
         "90 minutes",
         "12 bonus resources"
       ],
-      "img": "img/shots/careermaker.jpg",
+      "img": "img/shots/careermaker.webp",
       "site": "thedatacareermaker.carrd.co",
       "url": "https://thedatacareermaker.carrd.co/",
       "cta": "See the course",
-      "cat": "Job hunt course"
+      "cat": "Job hunt course",
+      "anchor": "career"
     }
   ],
   "comingSoon": {
@@ -294,7 +294,7 @@
       "brand": "TDWI",
       "format": "Sponsored YouTube video",
       "title": "How Much SQL, Python, Power BI You ACTUALLY Need in 2026",
-      "img": "img/cases/2q7nQnfl_y0.jpg",
+      "img": "img/cases/2q7nQnfl_y0.webp",
       "url": "https://www.youtube.com/watch?v=2q7nQnfl_y0",
       "count": 200637,
       "metric": "views"
@@ -303,7 +303,7 @@
       "brand": "DataCamp",
       "format": "Sponsored YouTube video",
       "title": "This is how you'll become a REMOTE Data Analyst in 2026",
-      "img": "img/cases/q5MOKiZzSFA.jpg",
+      "img": "img/cases/q5MOKiZzSFA.webp",
       "url": "https://www.youtube.com/watch?v=q5MOKiZzSFA",
       "count": 195827,
       "metric": "views"
@@ -312,7 +312,7 @@
       "brand": "Walter Writes AI",
       "format": "Sponsored YouTube video",
       "title": "Claude Just Changed Power BI FOREVER",
-      "img": "img/cases/zMZ8DDkxPOc.jpg",
+      "img": "img/cases/zMZ8DDkxPOc.webp",
       "url": "https://www.youtube.com/watch?v=zMZ8DDkxPOc",
       "count": 138548,
       "metric": "views"
@@ -323,21 +323,21 @@
       "brand": "DataCamp",
       "format": "Sponsored LinkedIn post",
       "title": "If you got plans this week, cancel them! DataCamp is FREE THIS WEEK!",
-      "img": "img/cases/li-datacamp.jpg",
+      "img": "img/cases/li-datacamp.webp",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467198727527555073/"
     },
     {
       "brand": "Wispr Flow",
       "format": "Sponsored LinkedIn infographic",
       "title": "I stopped typing my code requests.",
-      "img": "img/cases/li-wisprflow.jpg",
+      "img": "img/cases/li-wisprflow.webp",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521957441610276864/"
     },
     {
       "brand": "Miro",
       "format": "Sponsored LinkedIn carousel",
       "title": "Collaboration is the biggest AI hurdle in 2026.",
-      "img": "img/cases/li-miro.jpg",
+      "img": "img/cases/li-miro.webp",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7462858294374596608/"
     }
   ],
@@ -538,5 +538,28 @@
       "video": "https://www.youtube.com/watch?v=RCECd6SpFlA",
       "videoCta": "Watch me test it"
     }
+  },
+  "newsletter": {
+    "feed": "https://thdatapoint.substack.com/feed",
+    "posts": [
+      {
+        "title": "Nobody Uses Your Dashboard",
+        "sub": "Three reasons it fails, and none of them are your DAX",
+        "url": "https://thdatapoint.substack.com/p/nobody-uses-your-dashboard",
+        "date": "2026-11-10"
+      },
+      {
+        "title": "Your AI is Only as Good as What You Give It",
+        "sub": "Proper setups + Proper habits",
+        "url": "https://thdatapoint.substack.com/p/your-ai-is-only-as-good-as-what-you",
+        "date": "2026-10-30"
+      },
+      {
+        "title": "The 5 Trends Shaping How Top Data Analysts Work in 2026",
+        "url": "https://thdatapoint.substack.com/p/the-5-trends-shaping-how-top-data",
+        "date": "2026-06-22",
+        "sub": ""
+      }
+    ]
   }
 }
