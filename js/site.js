@@ -30,7 +30,14 @@ function countUp(el, to, f) {
   const step = t => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3); el.textContent = f(Math.round(to * e)); if (p < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
-function thumb(img, id) { img.src = 'img/thumbs/' + id + '.webp'; img.onerror = () => { img.onerror = null; img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; }; }
+// Thumbnails: a local copy if the site has one, otherwise YouTube's full-size image, otherwise its smaller one.
+// YouTube answers a missing full-size image with a tiny placeholder, so the size is checked after it loads.
+function thumb(img, id) {
+  const yt = name => 'https://i.ytimg.com/vi/' + id + '/' + name + '.jpg';
+  const small = () => { img.onerror = img.onload = null; img.src = yt('hqdefault'); };
+  img.onerror = () => { img.onerror = small; img.onload = () => { if (img.naturalWidth < 400) small(); else img.onload = null; }; img.src = yt('maxresdefault'); };
+  img.src = 'img/thumbs/' + id + '.webp';
+}
 
 function nav() {
   const n = $('.nav'); if (!n) return;
