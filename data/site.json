@@ -540,7 +540,6 @@
     }
   },
   "newsletter": {
-    "feed": "https://thdatapoint.substack.com/feed",
     "posts": [
       {
         "title": "Nobody Uses Your Dashboard",

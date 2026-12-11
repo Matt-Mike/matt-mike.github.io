@@ -1,4 +1,4 @@
-name: Refresh latest videos and newsletter
+name: Refresh latest videos
 on:
   schedule:
     # Fridays at 15:17 UTC (8:17 AM Phoenix)
@@ -19,4 +19,4 @@ jobs:
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
           git add data/site.json
-          git diff --cached --quiet || (git commit -m "Refresh latest videos and newsletter" && git push)
+          git diff --cached --quiet || (git commit -m "Refresh latest videos" && git push)
