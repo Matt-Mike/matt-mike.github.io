@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "email": "mattmike@thedriveagency.co",
   "socials": [
     {
       "id": "linkedin",
       "name": "LinkedIn",
       "unit": "followers",
-      "count": 97143,
+      "count": 99401,
       "url": "https://www.linkedin.com/in/matthewmike/",
       "cta": "Follow"
     },
@@ -14,7 +14,7 @@
       "id": "youtube",
       "name": "YouTube",
       "unit": "subscribers",
-      "count": 31300,
+      "count": 31500,
       "url": "https://www.youtube.com/@mattmike",
       "cta": "Subscribe"
     },
@@ -22,7 +22,7 @@
       "id": "substack",
       "name": "The Data Point",
       "unit": "newsletter subscribers",
-      "count": 12561,
+      "count": 12605,
       "url": "https://thdatapoint.substack.com/",
       "cta": "Subscribe"
     },
@@ -30,7 +30,7 @@
       "id": "instagram",
       "name": "Instagram",
       "unit": "followers",
-      "count": 143,
+      "count": 471,
       "url": "https://instagram.com/its_mattmike",
       "cta": "Follow"
     }
@@ -68,7 +68,7 @@
       "img": "img/work/certification-tier-list.webp",
       "alt": "Tier list: Data Analyst Certifications ranked S to F",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533153799838879744/",
-      "impressions": 459505
+      "impressions": 547057
     },
     {
       "type": "Data modeling",
@@ -284,10 +284,10 @@
     }
   ],
   "reach": {
-    "asOf": "2026-12-03",
-    "linkedinImpressionsYear": 4263326,
+    "asOf": "2026-12-11",
+    "linkedinImpressionsYear": 6627938,
     "linkedinYear": 2026,
-    "youtubeViews": 2428458
+    "youtubeViews": 2465378
   },
   "cases": [
     {
@@ -296,7 +296,7 @@
       "title": "How Much SQL, Python, Power BI You ACTUALLY Need in 2026",
       "img": "img/cases/2q7nQnfl_y0.webp",
       "url": "https://www.youtube.com/watch?v=2q7nQnfl_y0",
-      "count": 200637,
+      "count": 203853,
       "metric": "views"
     },
     {
@@ -305,7 +305,7 @@
       "title": "This is how you'll become a REMOTE Data Analyst in 2026",
       "img": "img/cases/q5MOKiZzSFA.webp",
       "url": "https://www.youtube.com/watch?v=q5MOKiZzSFA",
-      "count": 195827,
+      "count": 198881,
       "metric": "views"
     },
     {
@@ -314,7 +314,7 @@
       "title": "Claude Just Changed Power BI FOREVER",
       "img": "img/cases/zMZ8DDkxPOc.webp",
       "url": "https://www.youtube.com/watch?v=zMZ8DDkxPOc",
-      "count": 138548,
+      "count": 142468,
       "metric": "views"
     }
   ],
