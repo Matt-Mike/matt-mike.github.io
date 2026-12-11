@@ -79,20 +79,20 @@
       "impressions": 201985
     },
     {
+      "type": "Data pipelines",
+      "kind": "image",
+      "img": "img/work/data-pipeline-patterns.webp",
+      "alt": "Infographic: Data Pipeline Patterns",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534827755113230336/",
+      "impressions": 164850
+    },
+    {
       "type": "SQL",
       "kind": "image",
       "img": "img/work/sql-window-functions.webp",
       "alt": "Infographic: SQL Window Functions",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490401305371471873/",
       "impressions": 156521
-    },
-    {
-      "type": "Career roadmap",
-      "kind": "image",
-      "img": "img/work/data-analyst-roadmap.webp",
-      "alt": "Infographic: Data Analyst Roadmap 2026",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527366538555969536/",
-      "impressions": 98562
     }
   ],
   "learn": [
