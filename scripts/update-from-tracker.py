@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copy the public numbers from the Social Media Tracker into data/site.json.
 
-Usage:  python3 scripts/update-from-tracker.py <tracker.xlsx> [--dry-run]
+Usage:  python3 scripts/update-from-tracker.py <tracker.xlsx> [--dry-run] [--live=<id>=<count> ...]
 
 <tracker.xlsx> is an .xlsx export of the "Social Media Tracker" Google Sheet.
 The script changes only these fields, and only when the sheet has a usable value:
@@ -16,7 +16,12 @@ The script changes only these fields, and only when the sheet has a usable value
   updated, reach.asOf          today's date in Phoenix, when anything above changed
 
 A value that is missing, zero or implausible is skipped with a warning and the
-site keeps what it had. Nothing else in the file is touched.
+site keeps what it had. A count is never lowered by a sheet value that is older
+than the site's last update. Nothing else in the file is touched.
+
+--live=<id>=<count> passes a follower count read from the platform just now
+(ids: linkedin, youtube, substack, instagram), for an update between the weekly
+tracker runs. It is used when it is higher than the sheet's number.
 """
 import json
 import re
@@ -92,6 +97,13 @@ def set_value(obj, key, new, label):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
+    live = {}
+    for a in sys.argv[1:]:
+        m = re.fullmatch(r"--live=(linkedin|youtube|substack|instagram)=(\d+)", a)
+        if m:
+            live[m.group(1)] = int(m.group(2))
+        elif a.startswith("--") and a != "--dry-run":
+            sys.exit(f"Unrecognised option {a}\n{__doc__}")
     if len(args) != 1:
         sys.exit(__doc__)
     wb_f = openpyxl.load_workbook(args[0])                  # formulas, for links
@@ -99,6 +111,7 @@ def main():
     site = json.loads(SITE.read_text(encoding="utf-8"))
     before = json.dumps(site, sort_keys=True)
     today = datetime.now(PHOENIX).date()
+    site_updated = as_date(site.get("updated"))
 
     # ---- Totals tab -> follower counts and channel views
     totals = {}
@@ -110,28 +123,34 @@ def main():
         warnings.append("No Totals tab in the tracker: follower counts left as they are.")
 
     def total(platform, metric):
+        """(number, as-of date) from the Totals tab, or (None, None)."""
         value, when = totals.get((platform, metric), (None, None))
         if value is None:
             warnings.append(f"Totals tab has no number for {platform} / {metric}: left as it is.")
-            return None
+            return None, None
         if when and (today - when).days > STALE_DAYS:
             warnings.append(f"{platform} / {metric} was last filled on {when.isoformat()} (more than {STALE_DAYS} days ago).")
-        return int(round(value))
+        return int(round(value)), when
 
     for sid, key in (("linkedin", ("linkedin", "followers")), ("youtube", ("youtube", "subscribers")),
                      ("substack", ("newsletter", "subscribers")), ("instagram", ("instagram", "followers"))):
         entry = next((s for s in site.get("socials", []) if s.get("id") == sid), None)
-        new = total(*key)
+        new, when = total(*key)
+        if sid in live and (new is None or live[sid] > new):
+            new, when = live[sid], today   # a reading taken just now beats an older sheet value
         if entry is None or new is None:
             continue
         old = entry.get("count") or 0
         if old and new < old * 0.8:
             warnings.append(f"{sid} count {new} is far below the site's {old}: skipped, check the Totals tab.")
             continue
+        if new < old and (when is None or (site_updated and when < site_updated)):
+            warnings.append(f"{sid}: the sheet's {new} (as of {when}) is older than the site's {old} (updated {site_updated}): kept the site's.")
+            continue
         set_value(entry, "count", new, f"{sid} count")
 
     reach = site.setdefault("reach", {})
-    views = total("youtube", "channel views")
+    views, _ = total("youtube", "channel views")
     if views is not None:
         if views < (reach.get("youtubeViews") or 0):
             warnings.append(f"YouTube channel views {views} is below the site's {reach.get('youtubeViews')}: skipped.")
