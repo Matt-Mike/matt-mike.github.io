@@ -11,9 +11,17 @@ const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*
 
 const file = new URL('../data/site.json', import.meta.url);
 const site = JSON.parse(await readFile(file, 'utf8'));
-const res = await fetch(`https://www.youtube.com/feeds/videos.xml?playlist_id=${site.youtube.longformPlaylist}`);
-if (!res.ok) throw new Error(`YouTube feed returned ${res.status}`);
-const xml = await res.text();
+// YouTube's feed sometimes refuses or errors for a moment, so try a few times. If it still
+// can't be read, leave the list as it is: the weekly tracker update adds any video this misses.
+let xml = '';
+for (let attempt = 1; attempt <= 4 && !xml; attempt++) {
+  try {
+    const res = await fetch(`https://www.youtube.com/feeds/videos.xml?playlist_id=${site.youtube.longformPlaylist}`);
+    if (res.ok) xml = await res.text(); else console.warn(`Attempt ${attempt}: YouTube feed returned ${res.status}`);
+  } catch (e) { console.warn(`Attempt ${attempt}: ${e.message}`); }
+  if (!xml && attempt < 4) await new Promise(r => setTimeout(r, 30000));
+}
+if (!xml) { console.warn('YouTube feed could not be read. Nothing changed.'); process.exit(0); }
 const videos = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(([, e]) => ({
   id: tag(e, 'yt:videoId'), title: tag(e, 'title'), published: tag(e, 'published').slice(0, 10),
 })).filter(v => v.id && v.title && v.published).sort((a, b) => b.published.localeCompare(a.published)).slice(0, 4);

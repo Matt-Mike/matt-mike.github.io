@@ -13,6 +13,9 @@ The script changes only these fields, and only when the sheet has a usable value
   work[].impressions           that post's Impressions, when the sheet's is higher
   cases[].count                that video's Views, when the sheet's is higher
   newsletter.posts             the three newest rows of the Substack Articles tab
+  youtube.videos               a long-form video on the YouTube tab that is newer than
+                               every video listed on the site is added to the front
+                               (the GitHub job normally does this; this is the backup)
   updated, reach.asOf          today's date in Phoenix, when anything above changed
 
 A value that is missing, zero or implausible is skipped with a warning and the
@@ -196,11 +199,11 @@ def main():
         if m and post_impr.get(m.group(1), 0) > (w.get("impressions") or 0):
             set_value(w, "impressions", post_impr[m.group(1)], f"LinkedIn post \"{w.get('type', m.group(1))}\" impressions")
 
-    # ---- YouTube tab -> views for the featured partnership videos
-    video_views = {}
+    # ---- YouTube tab -> views for the featured partnership videos, and any video the site is missing
+    video_views, sheet_videos = {}, []
     if "YouTube" in wb_v.sheetnames:
         ws_v, ws_f = wb_v["YouTube"], wb_f["YouTube"]
-        cv, cl = header_index(ws_v, "Views"), header_index(ws_v, "Title + Link to Video")
+        cv, cl, cp = header_index(ws_v, "Views"), header_index(ws_v, "Title + Link to Video"), header_index(ws_v, "Publish date")
         if None in (cv, cl):
             warnings.append("YouTube tab: expected columns not found, skipped.")
         else:
@@ -208,10 +211,24 @@ def main():
                 m = re.search(r"(?:youtu\.be/|v=)([\w-]{11})", link_of(rf[cl]) or "")
                 if m and num(rv[cv]):
                     video_views[m.group(1)] = int(round(num(rv[cv])))
+                d = as_date(rv[cp]) if cp is not None else None
+                if m and d and d <= today and isinstance(rv[cl], str) and rv[cl].strip():
+                    sheet_videos.append({"id": m.group(1), "title": rv[cl].strip(), "published": d.isoformat()})
     for c in site.get("cases", []):
         m = re.search(r"(?:youtu\.be/|v=)([\w-]{11})", c.get("url", ""))
         if m and video_views.get(m.group(1), 0) > (c.get("count") or 0):
             set_value(c, "count", video_views[m.group(1)], f"{c.get('brand', m.group(1))} video views")
+
+    # Videos already listed keep their entries as they are; only newer ones are added, so this
+    # never undoes what the GitHub job wrote from YouTube's feed.
+    listed = site.get("youtube", {}).get("videos")
+    if isinstance(listed, list) and listed and sheet_videos:
+        newest = max(v.get("published", "") for v in listed)
+        have = {v.get("id") for v in listed}
+        missing = sorted((v for v in sheet_videos if v["id"] not in have and v["published"] > newest), key=lambda v: v["published"], reverse=True)
+        if missing:
+            site["youtube"]["videos"] = (missing + listed)[:len(listed)]
+            changes.append(f"Latest video: added \"{missing[0]['title']}\" ({missing[0]['published']})")
 
     # ---- Substack Articles tab -> latest newsletter issues
     if "Substack Articles" in wb_v.sheetnames:
