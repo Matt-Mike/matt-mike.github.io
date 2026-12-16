@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "email": "mattmike@thedriveagency.co",
   "socials": [
     {
@@ -30,9 +30,10 @@
       "id": "instagram",
       "name": "Instagram",
       "unit": "followers",
-      "count": 780,
+      "count": 1000,
       "url": "https://instagram.com/its_mattmike",
-      "cta": "Follow"
+      "cta": "Follow",
+      "tag": "New platform"
     }
   ],
   "youtube": {
@@ -284,7 +285,7 @@
     }
   ],
   "reach": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "linkedinImpressionsYear": 6627938,
     "linkedinYear": 2026,
     "youtubeViews": 2500835

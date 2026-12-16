@@ -5,7 +5,9 @@ window.__mm = 1;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => Number(n).toLocaleString('en-US');
-const k = n => n >= 1e6 ? (Math.floor(n / 1e5) / 10) + 'M' : n >= 1e5 ? Math.floor(n / 1000) + 'K' : n >= 1000 ? (Math.floor(n / 100) / 10) + 'K' : String(n);
+// Short form for big numbers. Anything under 10,000 is shown exactly (1,000 reads better than 1K).
+const kShort = n => n >= 1e6 ? (Math.floor(n / 1e5) / 10) + 'M' : n >= 1e5 ? Math.floor(n / 1000) + 'K' : n >= 1000 ? (Math.floor(n / 100) / 10) + 'K' : String(n);
+const k = n => n < 1e4 ? fmt(n) : kShort(n);
 const dt = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const day = s => dt(s).toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
 const month = s => dt(s).toLocaleDateString('en-US', {month: 'long', year: 'numeric'});
@@ -60,7 +62,8 @@ function nav() {
 
 function reveal() {
   const els = $$('.rv');
-  const show = e => { e.classList.add('in'); $$('[data-n]', e).concat(e.matches('[data-n]') ? [e] : []).forEach(b => { if (b._done) return; b._done = 1; countUp(b, +b.dataset.n, b.dataset.f === 'plus' ? v => Math.floor(v / 1000) + 'K+' : b.dataset.f === 'k' ? k : fmt); }); };
+  // A count-up keeps one number style from start to finish: exact digits for totals under 10,000, short form (12.6K) above.
+  const show = e => { e.classList.add('in'); $$('[data-n]', e).concat(e.matches('[data-n]') ? [e] : []).forEach(b => { if (b._done) return; b._done = 1; countUp(b, +b.dataset.n, b.dataset.f === 'plus' ? v => Math.floor(v / 1000) + 'K+' : b.dataset.f === 'k' ? (+b.dataset.n < 1e4 ? fmt : kShort) : fmt); }); };
   if (reduce || !('IntersectionObserver' in window)) { els.forEach(show); return; }
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } }), {rootMargin: '0px 0px -6% 0px', threshold: .04});
   els.forEach(e => io.observe(e));
@@ -115,8 +118,9 @@ const pages = {
     const total = d.socials.reduce((a, s) => a + s.count, 0);
     $('#ledeTotal').textContent = fmt(Math.floor(total / 1000) * 1000);
     const label = s => s.id === 'substack' ? 'Newsletter subscribers' : s.name + ' ' + s.unit;
-    const main = ['linkedin', 'youtube', 'substack'].map(id => d.socials.find(s => s.id === id)).filter(Boolean);
-    $('#stats').innerHTML = `<div class="stat"><b data-n="${total}" data-f="plus">0</b><span>people follow my work</span></div>` + main.map(s => `<a class="stat" href="${esc(s.url)}" ${ext}><b data-n="${s.count}" data-f="k">0</b><span>${icon(s.id)}${esc(label(s))}</span></a>`).join('');
+    const main = ['linkedin', 'youtube', 'substack', 'instagram'].map(id => d.socials.find(s => s.id === id)).filter(Boolean);
+    const tag = s => s.tag ? `<small class="new">${esc(s.tag)}</small>` : '';   // e.g. "New platform", set per platform in site.json
+    $('#stats').innerHTML = `<div class="stat"><b data-n="${total}" data-f="plus">0</b><span>people follow my work</span></div>` + main.map(s => `<a class="stat" href="${esc(s.url)}" ${ext}><b data-n="${s.count}" data-f="k">0</b><span>${icon(s.id)}${esc(label(s))}</span>${tag(s)}</a>`).join('');
     $('#logos').innerHTML = d.brands.map(b => `<li><img src="${esc(b.img)}" alt="${esc(b.name)}" style="--h:${+b.h}"></li>`).join('');
 
     const vids = d.youtube.videos, v = vids[0];
@@ -146,6 +150,8 @@ const pages = {
     $('#liImp').textContent = k(d.reach.linkedinImpressionsYear); $('#liImpL').textContent = 'LinkedIn impressions in ' + d.reach.linkedinYear;
     $('#ytViews').textContent = k(d.reach.youtubeViews);
     const sub = d.socials.find(s => s.id === 'substack'); if (sub) $('#news').textContent = k(sub.count);
+    const ig = d.socials.find(s => s.id === 'instagram');
+    if (ig) { $('#igF').textContent = k(ig.count); if (ig.tag) { $('#igTag').textContent = ig.tag; $('#igTag').hidden = false; } } else $('#igCell').hidden = true;
     $('#tiles').innerHTML = d.partners.map(b => `<div class="tile"><img src="${esc(b.img)}" alt="${esc(b.name)}" style="--h:${+b.h}" loading="lazy"></div>`).join('') + '<div class="tile">and many more</div>';
     if (d.repeat) { const r = d.repeat; $('#repeat').hidden = false; $('#repeat').innerHTML = `<div class="who"><span class="mono">Long-term partner</span><img src="${esc(r.logo)}" alt="${esc(r.brand)}"></div><div class="rn"><b>${+r.count}</b><span class="mono">${esc(r.unit)} since ${esc(r.since.split(' ').pop())}</span></div><p>${esc(r.brand)} has sponsored ${+r.count} of my YouTube videos since ${esc(r.since)}. ${esc(r.also)}</p>`; }
     $('#cases').innerHTML = d.cases.map(c => `<a class="card case" href="${esc(c.url)}" ${ext}><img src="${esc(c.img)}" alt="" loading="lazy"><div class="in"><span class="mono">${esc(c.format)}</span><h3>${esc(c.brand)}</h3><p>${esc(c.title)}</p><div class="num"><b>${k(c.count)}</b><span class="mono">${esc(c.metric)}</span></div></div></a>`).join('');
