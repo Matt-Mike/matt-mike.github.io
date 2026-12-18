@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "email": "mattmike@thedriveagency.co",
   "socials": [
     {
       "id": "linkedin",
       "name": "LinkedIn",
       "unit": "followers",
-      "count": 100026,
+      "count": 100315,
       "url": "https://www.linkedin.com/in/matthewmike/",
       "cta": "Follow"
     },
@@ -14,7 +14,7 @@
       "id": "youtube",
       "name": "YouTube",
       "unit": "subscribers",
-      "count": 31800,
+      "count": 32000,
       "url": "https://www.youtube.com/@mattmike",
       "cta": "Subscribe"
     },
@@ -22,7 +22,7 @@
       "id": "substack",
       "name": "The Data Point",
       "unit": "newsletter subscribers",
-      "count": 12629,
+      "count": 12641,
       "url": "https://thdatapoint.substack.com/",
       "cta": "Subscribe"
     },
@@ -30,7 +30,7 @@
       "id": "instagram",
       "name": "Instagram",
       "unit": "followers",
-      "count": 1000,
+      "count": 1362,
       "url": "https://instagram.com/its_mattmike",
       "cta": "Follow",
       "tag": "New platform"
@@ -85,7 +85,7 @@
       "img": "img/work/data-pipeline-patterns.webp",
       "alt": "Infographic: Data Pipeline Patterns",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534827755113230336/",
-      "impressions": 164850
+      "impressions": 167647
     },
     {
       "type": "SQL",
@@ -285,10 +285,10 @@
     }
   ],
   "reach": {
-    "asOf": "2026-12-16",
-    "linkedinImpressionsYear": 6627938,
+    "asOf": "2026-12-18",
+    "linkedinImpressionsYear": 7162592,
     "linkedinYear": 2026,
-    "youtubeViews": 2500835
+    "youtubeViews": 2524803
   },
   "cases": [
     {
@@ -297,7 +297,7 @@
       "title": "How Much SQL, Python, Power BI You ACTUALLY Need in 2026",
       "img": "img/cases/2q7nQnfl_y0.webp",
       "url": "https://www.youtube.com/watch?v=2q7nQnfl_y0",
-      "count": 203853,
+      "count": 206011,
       "metric": "views"
     },
     {
@@ -306,7 +306,7 @@
       "title": "This is how you'll become a REMOTE Data Analyst in 2026",
       "img": "img/cases/q5MOKiZzSFA.webp",
       "url": "https://www.youtube.com/watch?v=q5MOKiZzSFA",
-      "count": 198881,
+      "count": 201174,
       "metric": "views"
     },
     {
@@ -315,7 +315,7 @@
       "title": "Claude Just Changed Power BI FOREVER",
       "img": "img/cases/zMZ8DDkxPOc.webp",
       "url": "https://www.youtube.com/watch?v=zMZ8DDkxPOc",
-      "count": 142468,
+      "count": 145236,
       "metric": "views"
     }
   ],
