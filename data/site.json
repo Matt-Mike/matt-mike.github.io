@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-27",
   "email": "mattmike@thedriveagency.co",
   "socials": [
     {
       "id": "linkedin",
       "name": "LinkedIn",
       "unit": "followers",
-      "count": 100315,
+      "count": 100638,
       "url": "https://www.linkedin.com/in/matthewmike/",
       "cta": "Follow"
     },
@@ -14,7 +14,7 @@
       "id": "youtube",
       "name": "YouTube",
       "unit": "subscribers",
-      "count": 32000,
+      "count": 32500,
       "url": "https://www.youtube.com/@mattmike",
       "cta": "Subscribe"
     },
@@ -22,7 +22,7 @@
       "id": "substack",
       "name": "The Data Point",
       "unit": "newsletter subscribers",
-      "count": 12641,
+      "count": 12633,
       "url": "https://thdatapoint.substack.com/",
       "cta": "Subscribe"
     },
@@ -30,7 +30,7 @@
       "id": "instagram",
       "name": "Instagram",
       "unit": "followers",
-      "count": 1362,
+      "count": 1867,
       "url": "https://instagram.com/its_mattmike",
       "cta": "Follow",
       "tag": "New platform"
@@ -285,10 +285,10 @@
     }
   ],
   "reach": {
-    "asOf": "2026-12-18",
-    "linkedinImpressionsYear": 7162592,
+    "asOf": "2026-12-27",
+    "linkedinImpressionsYear": 7214205,
     "linkedinYear": 2026,
-    "youtubeViews": 2524803
+    "youtubeViews": 2589488
   },
   "cases": [
     {
@@ -297,7 +297,7 @@
       "title": "How Much SQL, Python, Power BI You ACTUALLY Need in 2026",
       "img": "img/cases/2q7nQnfl_y0.webp",
       "url": "https://www.youtube.com/watch?v=2q7nQnfl_y0",
-      "count": 206011,
+      "count": 207212,
       "metric": "views"
     },
     {
@@ -306,7 +306,7 @@
       "title": "This is how you'll become a REMOTE Data Analyst in 2026",
       "img": "img/cases/q5MOKiZzSFA.webp",
       "url": "https://www.youtube.com/watch?v=q5MOKiZzSFA",
-      "count": 201174,
+      "count": 203083,
       "metric": "views"
     },
     {
@@ -315,7 +315,7 @@
       "title": "Claude Just Changed Power BI FOREVER",
       "img": "img/cases/zMZ8DDkxPOc.webp",
       "url": "https://www.youtube.com/watch?v=zMZ8DDkxPOc",
-      "count": 145236,
+      "count": 147278,
       "metric": "views"
     }
   ],
@@ -543,6 +543,12 @@
   "newsletter": {
     "posts": [
       {
+        "title": "How I'd Become a Data Analyst in 2027 (Starting From Zero)",
+        "sub": "",
+        "url": "https://thdatapoint.substack.com/p/how-id-become-a-data-analyst-in-2027",
+        "date": "2026-12-21"
+      },
+      {
         "title": "Nobody Uses Your Dashboard",
         "sub": "Three reasons it fails, and none of them are your DAX",
         "url": "https://thdatapoint.substack.com/p/nobody-uses-your-dashboard",
@@ -553,12 +559,6 @@
         "sub": "Proper setups + Proper habits",
         "url": "https://thdatapoint.substack.com/p/your-ai-is-only-as-good-as-what-you",
         "date": "2026-10-30"
-      },
-      {
-        "title": "The 5 Trends Shaping How Top Data Analysts Work in 2026",
-        "url": "https://thdatapoint.substack.com/p/the-5-trends-shaping-how-top-data",
-        "date": "2026-06-22",
-        "sub": ""
       }
     ]
   }
