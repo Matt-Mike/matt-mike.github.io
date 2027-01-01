@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "email": "mattmike@thedriveagency.co",
   "socials": [
     {
       "id": "linkedin",
       "name": "LinkedIn",
       "unit": "followers",
-      "count": 100638,
+      "count": 101185,
       "url": "https://www.linkedin.com/in/matthewmike/",
       "cta": "Follow"
     },
@@ -14,7 +14,7 @@
       "id": "youtube",
       "name": "YouTube",
       "unit": "subscribers",
-      "count": 32500,
+      "count": 32800,
       "url": "https://www.youtube.com/@mattmike",
       "cta": "Subscribe"
     },
@@ -22,7 +22,7 @@
       "id": "substack",
       "name": "The Data Point",
       "unit": "newsletter subscribers",
-      "count": 12633,
+      "count": 12747,
       "url": "https://thdatapoint.substack.com/",
       "cta": "Subscribe"
     },
@@ -30,7 +30,7 @@
       "id": "instagram",
       "name": "Instagram",
       "unit": "followers",
-      "count": 1867,
+      "count": 2183,
       "url": "https://instagram.com/its_mattmike",
       "cta": "Follow",
       "tag": "New platform"
@@ -285,10 +285,10 @@
     }
   ],
   "reach": {
-    "asOf": "2026-12-27",
-    "linkedinImpressionsYear": 7214205,
+    "asOf": "2027-01-01",
+    "linkedinImpressionsYear": 7351219,
     "linkedinYear": 2026,
-    "youtubeViews": 2589488
+    "youtubeViews": 2638034
   },
   "cases": [
     {
@@ -297,7 +297,7 @@
       "title": "How Much SQL, Python, Power BI You ACTUALLY Need in 2026",
       "img": "img/cases/2q7nQnfl_y0.webp",
       "url": "https://www.youtube.com/watch?v=2q7nQnfl_y0",
-      "count": 207212,
+      "count": 208086,
       "metric": "views"
     },
     {
@@ -306,7 +306,7 @@
       "title": "This is how you'll become a REMOTE Data Analyst in 2026",
       "img": "img/cases/q5MOKiZzSFA.webp",
       "url": "https://www.youtube.com/watch?v=q5MOKiZzSFA",
-      "count": 203083,
+      "count": 204560,
       "metric": "views"
     },
     {
@@ -315,7 +315,7 @@
       "title": "Claude Just Changed Power BI FOREVER",
       "img": "img/cases/zMZ8DDkxPOc.webp",
       "url": "https://www.youtube.com/watch?v=zMZ8DDkxPOc",
-      "count": 147278,
+      "count": 149085,
       "metric": "views"
     }
   ],
